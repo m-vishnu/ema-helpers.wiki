@@ -19,16 +19,27 @@ Format of the unstructured 'answers' column:
 
 for the values:
 label,		collected_at,	value
+
 loudness,	1618345938,	100
+
 cumberness,	1618345991,	11
+
 jawbone,	1618345998,	80
+
 neck,		1618346040,	34
+
 tin_day,	1618346047,	41
+
 tin_cumber,	1618346053,	86
+
 tin_max,	1618346074,	27
+
 movement,	1618346088,	37
+
 stress,		1618346090,	90
+
 emotion,	1618346093,	100
+
 
 What processing code should do:
     1. Filter answersheets table for only one questionnaire. This is questionnaireID=17 for EMA data
