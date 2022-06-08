@@ -5,6 +5,7 @@ EMA data
 The answersheets table is semi-structured. It has the userID, questionnaireID and the timestamp, but because the database is designed to accept arbitrary mHealth applications, there is a single column answers that has a list of dictionaries where each dictionary has a key ‘label’ that tells you the question, and ‘value’ that tells you how that question was answered.
 
 Format of the unstructured 'answers' column:
+
 [{"label":"loudness","collected_at":1618345938,"value":100}, 
 {"label":"cumberness","collected_at":1618345991,"value":11}, 
 {"collected_at":1618345998,"value":80,"label":"jawbone"},
